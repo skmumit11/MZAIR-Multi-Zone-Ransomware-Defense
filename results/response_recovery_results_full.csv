@@ -1,0 +1,4 @@
+Scenario,T_alert (s),T_contain (s),T_recover (s),Loss (%),Recovery (%),Files Encrypted,Files Recovered,Files Saved,Avg Response Level,Zones Affected,Spread to Higher Zone (%),Actions,Containment Status,Recovery Status
+Low-Risk,1.1,3.16,6.91,9.29,51.0,1717.03,423.04,558.31,1.76,2.2,32.85,"isolate, kill, monitor, quarantine","full, none, partial","0.0, 1.0, 2.0"
+Moderate-Risk,0.51,2.56,10.49,15.27,71.89,3441.27,2475.17,1046.13,3.73,2.09,35.93,"isolate, kill, monitor, quarantine","full, none, partial","0.0, 1.0, 2.0"
+High-Risk,0.13,2.22,8.92,15.09,79.7,2500.17,1985.71,813.99,4.49,2.48,45.71,"isolate, kill, monitor, quarantine","full, none, partial","0.0, 1.0, 2.0"

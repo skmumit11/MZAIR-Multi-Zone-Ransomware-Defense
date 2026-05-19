@@ -1,0 +1,8 @@
+Method,Accuracy,Precision,Recall,F1,ROC-AUC
+Majority-class baseline,0.8694,0.8694,1.0,0.9301,0.5
+Entropy-only threshold,0.8829,0.9154,0.9534,0.934,0.911
+Operation-only rule,0.9775,1.0,0.9741,0.9869,0.987
+Zone-only rule,0.6261,0.9911,0.5751,0.7279,0.7703
+Full leakage-controlled set,1.0,1.0,1.0,1.0,1.0
+Only zone + operation,0.9775,1.0,0.9741,0.9869,0.9906
+Only numeric behavior,0.9955,0.9948,1.0,0.9974,1.0

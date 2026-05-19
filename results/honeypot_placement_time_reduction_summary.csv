@@ -1,0 +1,4 @@
+Metric,Single-zone average (s),Multi-zone MZAIR (s),Reduction (%)
+T_first (s),1.871,0.25,86.64
+T_alert (s),2.416,0.798,66.974
+T_contain (s),4.998,3.277,34.437

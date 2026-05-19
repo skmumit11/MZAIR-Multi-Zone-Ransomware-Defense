@@ -1,0 +1,7 @@
+Detection Method,Accuracy,Precision,Recall,F1,ROC-AUC
+Entropy-only threshold,0.8829,0.9154,0.9534,0.934,0.911
+Operation-only rule,0.9775,1.0,0.9741,0.9869,0.987
+Zone-only rule,0.6261,0.9911,0.5751,0.7279,0.7703
+Honeypot-trigger only,0.2297,1.0,0.114,0.2047,0.557
+AI-based RF,1.0,1.0,1.0,1.0,1.0
+Combined MZAIR Detection,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+MZAIR RF,1.0,1.0,1.0,1.0,1.0
+Gradient Boosting,1.0,1.0,1.0,1.0,1.0
+SVM (RBF),1.0,1.0,1.0,1.0,1.0
+Logistic Regression,0.9955,1.0,0.9948,0.9974,1.0
